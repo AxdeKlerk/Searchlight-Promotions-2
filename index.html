@@ -10,28 +10,30 @@
   </head>
   <body>
 
-<header class="container-fluid p-0 m-0 bg-black" id="header">
-  <!-- Layout for < 992px -->
-  <div class="d-flex d-lg-none flex-column align-items-center">
-    <!-- Row 1: logo + title and hamburger -->
-    <div class="w-100 d-flex justify-content-between align-items-center mb-2">
-      <div class="d-flex align-items-center" id="logo">
-        <img src="assets/images/logo.png" alt="logo" class="header-img me-2">
-        <span class="text-brand">SEARCHLIGHT PROMOTIONS</span>
+<header class="container-fluid m-0 bg-black" id="header">
+  <div class="row g-0">
+    <!-- Layout for < 992px -->
+    <div class="d-flex d-lg-none flex-column align-items-center">
+      <!-- Row 1: logo + title and hamburger -->
+      <div class="w-100 d-flex justify-content-between align-items-center mb-2">
+        <div class="d-flex align-items-center" id="logo">
+          <img src="assets/images/logo.png" alt="logo" class="header-img me-2">
+          <span class="text-brand">SEARCHLIGHT PROMOTIONS</span>
+        </div>
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarLinks"
+                aria-controls="navbarLinks"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
       </div>
-      <button class="navbar-toggler" type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#navbarLinks"
-              aria-controls="navbarLinks"
-              aria-expanded="false"
-              aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-    </div>
 
-    <!-- Row 2: partner image centered -->
-    <div>
-      <img src="assets/images/Roxoff/Roxoff-logo-2026-v3.png" href="#" alt="partner badge" class="header-img">
+      <!-- Row 2: partner image centered -->
+      <div>
+        <img src="assets/images/Roxoff/Roxoff-logo-2026-v3.png" href="#" alt="partner badge" class="header-img">
+      </div>
     </div>
   </div>
 
@@ -188,11 +190,12 @@
       <img src="assets/images/about/simon-and-terry-4.jpg" class="d-block w-100 a-img" alt="photo of simon and terry">
         <p>Simon(L) and Terry(R)</p>
     </div>
-    <div class="row gy-2 align-items-center">
+    <div class="row g-0 gy-2 align-items-center">
       <div class="col-md-8 offset-md-2"><p>Simon Powell and Terry Nation, the rock ‘n’ roll, power-house duo behind <b>Searchlight Promotions</b>, boasting a combined 25 years of experience in promoting rock and metal gigs. These guys are like musical treasure hunters, passionately scouring the land for up-and-coming unsigned rock and metal bands for Norwich.</p>
       </div>
     </div>
   </div>
+
   <!--About grn bar-->  
   <div class="row gy-2 align-items-center">
     <div class="col">
@@ -211,7 +214,6 @@
       <p>Enter <b>Searchlight Promotions</b>, dedicated to shining a spotlight on the freshest talent in the biz. Their mission? To champion unsigned musicians and bands spanning everything from classic rock to thumping heavy metal.</p>
       <p>Riding high on their success with <b>Searchlight Promotions</b>, our dynamic pair birthed <b>ROXOFF</b>, a one-day music festival that kicked off in 2024. This.Is.A.Wild indoor bash at <em>The Brickmakers</em> in  Norwich.</p>
       <p>The dream is to transform <b>ROXOFF</b> into an epic outdoor, two-day festival complete with camping and all the glorious chaos that comes with it; old and new friendships forged over cold beers while headbanging to emerging rock and metal bands in the glorious British weather.</p>
-      </div>
     </div>
   </div>
 </div>
@@ -627,9 +629,11 @@
       <img src="assets/images/logo.png" alt="logo" class="d-inline-block align-text-center f-img">SEARCHLIGHT PROMOTIONS</a>
     </div>
   </div>
-  <div class="col f-item">
-    <p><img src="assets/images/footer/copyright.png" class="d-inline-block align-text-center cr-img" alt="copyright ax designs">/*axdesigns*/</p>
-  </div>
+  <div class="row">
+    <div class="col f-item">
+      <p class="cr-text">&copy; /*axdesigns*/</p>
+    </div>
+</div>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>

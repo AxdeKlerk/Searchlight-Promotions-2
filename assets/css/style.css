@@ -8,8 +8,9 @@ body {
     font-size: 12px;
     color:white;
     /*height: 100vh;*/
-    margin-left: 10px;
-    padding-top: 1rem;
+    padding: 0 10px;
+    max-width: 1400px;
+    margin: 0 auto; 
 }
 .page-title {
     font-size: 0.8rem;
@@ -26,6 +27,7 @@ h3 {
     top: 0;
     width: 100%;
     height: auto;
+    padding-top: 1rem;
     background-color: black;
     z-index: 9999;
 }
@@ -36,14 +38,16 @@ h3 {
 .navbar-toggler {
     width: 1.5rem;
     height: 1.5rem;
+    flex-shrink: 0;
 }
 .navbar-toggler-icon {
     width: 90%;
     height: 100%;
 }
-.text-brand{
+.text-brand {
     color: #11ED73;
     font-size: 1rem;
+    white-space: nowrap;
 }
 .header-brand {
     margin-top: 1rem;
@@ -215,7 +219,6 @@ h3 {
 /*Footer*/
 .f-item {
     margin-top: 1rem;
-    margin-right: -2rem;
     background-color: black;
     color: #11ED73;
 }
@@ -227,12 +230,18 @@ h3 {
     text-decoration: none;
 }
 .f-img {
-    height: 2.5rem;
+    height: 0.5rem;
 }
 .cr-img {
     height: 0.8rem;
     width: auto;
     margin-right: 0.5rem;
+    position: relative;
+    top: 1px;
+}
+.cr-text {
+    color: #11ED73;
+    text-align: center;
 }
 
 /*Thank you message*/
@@ -252,7 +261,7 @@ h3 {
 /*1 Extra small mobile devices (small phones, 320px and above)*/
 @media screen and (min-width: 320px) {
     .text-brand {
-        font-size: 1.2rem;
+        font-size: clamp(1rem, 5.2vw, 1.4rem);
     }
     .header-img {
         height: 2.5rem;
@@ -271,7 +280,7 @@ h3 {
 /*2 Small mobile devices (phones, 360px and above)*/
 @media screen and (min-width: 360px) {
     .text-brand {
-        font-size: 1.4rem;
+    font-size: clamp(1rem, 5.2vw, 1.4rem);
     }
     .header-img {
         height: 3rem;
@@ -320,9 +329,6 @@ h3 {
     .navbar-toggler {
         width: 1.8rem;
         height: 1.8rem;
-    }
-    .navbar-toggler-icon {
-        margin-right: 1rem;
     }
     #carousel {
         margin-top: 1rem;
